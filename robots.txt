@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--7gql471emoqgha.com/sitemap.xml

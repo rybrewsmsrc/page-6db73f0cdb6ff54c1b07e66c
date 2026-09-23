@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "094cce3ad2190d389c4893bd",
+  "owner": "rybrewsmsrc",
+  "repo": "page-6db73f0cdb6ff54c1b07e66c",
+  "title": "NAND",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6db73f0cdb6ff54c1b07e66c",
+      "a": "NAND",
+      "b": "稳定全球clash加速器",
+      "entity": "NAND",
+      "brand": "NAND",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bb6f2678087d95912d26d3b1aabaa81db212e051de325cfe90caa48eb2608b49",
+      "content": {
+        "primary_entity": "NAND",
+        "keyword1": "NAND",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，先确认系统与订阅格式，再完成配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先明确设备数量与月流量，再对照套餐权益挑选版本。",
+          "AI_CLOSING_TITLE": "挑选合适的套餐版本",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅。基础版每月100GB流量、支持3台设备；旗舰版每月300GB流量、支持5台设备，含全节点原生流媒体解锁与IPLC专线游戏加速优化；团队版每月1000GB流量、支持20台设备，提供VIP专属高带宽节点与企业定制路由。按年付分别为¥150、¥350与¥850，适合不同规模的日常使用。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期展开，方便快速定位合适版本。",
+          "AI_FEATURES_TITLE": "订阅前可留意的三点",
+          "AI_FEATURE_TEXT_1": "日常1至3台设备、月流量100GB以内，基础版即可覆盖轻量使用。",
+          "AI_FEATURE_TEXT_2": "需要流媒体解锁或游戏加速，旗舰版含全节点原生解锁与IPLC专线优化。",
+          "AI_FEATURE_TEXT_3": "多设备或小团队协作，团队版支持20台设备与定制路由，年付更划算。",
+          "AI_FEATURE_TITLE_1": "按用量选版本",
+          "AI_FEATURE_TITLE_2": "看解锁与加速",
+          "AI_FEATURE_TITLE_3": "算设备与周期",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，按设备类型逐步操作即可。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "NAND 提供基础版、旗舰版与团队版三档订阅，覆盖不同的月流量、设备数量与加速需求。选择版本后，可结合设备类型与客户端文档完成订阅导入，按年付还能享受对应优惠价格。",
+          "AI_HERO_SUBTITLE": "多档订阅覆盖不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版支持20台设备与定制路由",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，年付分别¥150、¥350与¥850，可按月流量和在线设备数对比。",
+          "AI_PLANS_TITLE": "对比套餐权益",
+          "AI_STEP_TEXT_1": "根据月流量、同时在线设备数量和解锁需求，从基础版、旗舰版、团队版中选定订阅版本。",
+          "AI_STEP_TEXT_2": "查看所选版本对系统版本、客户端类型与订阅格式的要求，确认设备满足基本条件。",
+          "AI_STEP_TEXT_3": "依照对应客户端的配置文档导入订阅，完成节点选择与连接设置。",
+          "AI_STEP_TITLE_1": "选择服务版本",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "NAND多档订阅选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "NAND 套餐按年付比月付省多少？",
+          "AI_FAQ_ANSWER_1": "基础版年付150元相当于月付15元，旗舰版年付350元，团队版年付850元，均比按月支付节省两个月费用。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台设备同时在线，超出数量需要升级套餐。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版搭载 IPLC 专线，对延迟敏感的游戏加速和实时通信场景更友好，同时提供全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端上导入？",
+          "AI_FAQ_ANSWER_4": "根据设备系统选择对应客户端，获取订阅地址后按照客户端文档的导入步骤操作，即可加载节点并连接。",
+          "AI_FAQ_QUESTION_5": "团队版支持定制路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由，并配有 VIP 专属高带宽节点与专属客户经理服务，适合多设备团队使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--7gql471emoqgha.com",
+    "host": "xn--7gql471emoqgha.com"
+  },
+  "file_hashes": {
+    "index.html": "71e882c475fa46eb41c520cc3d0121cb56724eb5428fa52a0ce784bf4590423c",
+    "sitemap.xml": "9e654198eb365c8d253743f89ca40727aa60b5413792daa0d875a2df3fb409c4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "253725ae5ca83f20fe6c1de66b06a792d6c0c6b68396f926a9b190dd00ae33d3",
+    "robots.txt": "0a299824b161f7feaa9549e39bea9017ed0dea34efe1238372962d2e8e8c6ea6",
+    "95286a90617d58ebea8445f6690a7125.txt": "1a3102c1bfdd425a56fe0d7138e8613981d1395fa66c9bf362402a74bc5e3736"
+  },
+  "revision": "f76c6f00bd4acfc7ea332630cb4be08b19507b5a7e48f830a3311de122713f93"
+}
